@@ -1,0 +1,19 @@
+embedding_model: BAAI/bge-m3
+score_threshold: 0.57
+top_k: 8
+
+normas:
+  - norma: NR-01
+    arquivo: nr-01-atualizada-2025-i-3.pdf
+  - norma: NR-06
+    arquivo: nr-06-atualizada-2025-ii.pdf
+  - norma: NR-10
+    arquivo: nr-10-atualizada-2026-1.pdf
+  - norma: NR-17
+    arquivo: nr-17-atualizada-2023.pdf
+  - norma: NR-17-I
+    arquivo: nr-17-anexo-i-checkout-atualizado-2023.pdf
+  - norma: NR-17-II
+    arquivo: nr-17-anexo-ii-teleatendimento-atualizado-2023.pdf
+  - norma: NR-35
+    arquivo: nr-35-atualizada-2025-1.pdf
